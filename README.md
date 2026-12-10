@@ -1,0 +1,1 @@
+This repository is no longer used and is deprecated. It was used to have the Python Future pip dependency. I was using it for my TV. It didn’t work, so I didn’t use it again. Feel free to use the module if you need.
